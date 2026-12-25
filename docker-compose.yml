@@ -1,9 +1,6 @@
 services:
   api:
-    build:
-      context: .
-      dockerfile: Dockerfile
-    image: devopsflow-api:v1
+    image: ghcr.io/shahzaibsaeed055-droid/devopsflow-api:latest
     container_name: devopsflow-api
     expose:
       - "8000"
